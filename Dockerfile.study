@@ -1,0 +1,4 @@
+FROM sleep-decoder:pilot
+COPY *.py cassette.sha256 ./
+ENTRYPOINT ["python", "study.py"]
+RUN python -m unittest test_study
